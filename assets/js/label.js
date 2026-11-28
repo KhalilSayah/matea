@@ -132,10 +132,10 @@ MATEA.label = (function () {
       '</div>' +
 
       '<div class="sec">' +
-        '<p class="lb">SHIP TO / DESTINATAIRE :</p>' +
+        '<p class="lb">SHIP TO / DESTINATAIRE — STOP DESK / POINT RELAIS :</p>' +
         '<p class="who">' + esc(order.first_name) + ' ' + esc(order.last_name) + '</p>' +
         '<p class="tel">Tel : ' + esc(order.phone) + '</p>' +
-        '<p class="adr">' + esc(order.address) + '</p>' +
+        '<p class="adr">Point relais : ' + esc(order.address) + '</p>' +
         '<p class="wil">' + esc(order.wilaya) + '</p>' +
       '</div>' +
 

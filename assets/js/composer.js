@@ -100,15 +100,18 @@
                 '<select id="wilaya" required autocomplete="address-level1">' +
                   '<option value="" data-t="fWilayaPick">Choisis ta wilaya</option>' +
                 '</select></label>' +
-              '<label><span class="lb" data-t="fAddress">Adresse de livraison</span>' +
+              '<label><span class="lb" data-t="fAddress">Point relais de retrait</span>' +
                 '<textarea id="address" rows="2" required autocomplete="street-address" ' +
-                'placeholder="Cité, rue, numéro, point de repère" data-t="fAddressPh" ' +
-                'data-tattr="placeholder"></textarea></label>' +
+                'placeholder="Commune et nom du point relais, ou point de repère" ' +
+                'data-t="fAddressPh" data-tattr="placeholder"></textarea></label>' +
             '</div>' +
+            '<p class="fine" data-t="ordRelay">Livraison en <b>point relais</b> : le colis part ' +
+              'à l\'agence de ta wilaya et tu le récupères là-bas. Pas de livraison ' +
+              'à ton adresse.</p>' +
             '<p class="err" id="formErr" role="alert"></p>' +
             '<button type="submit" class="send" id="sendBtn" data-t="ordSend">Confirmer la commande</button>' +
             '<p class="fine" data-t="ordFine">On ne demande que le strict nécessaire pour te rappeler. ' +
-              'Aucun paiement en ligne : tu règles à la livraison.</p>' +
+              'Aucun paiement en ligne : tu règles au retrait, au point relais.</p>' +
           '</form>' +
         '</div>' +
         '<div id="doneStep" hidden>' +
@@ -117,7 +120,7 @@
             '<h2 data-t="ordDone">C\'est enregistré.</h2>' +
             '<div class="ref" id="doneRef">MT-------</div>' +
             '<p data-t="ordDoneMsg">Garde cette référence. On t\'appelle dans la journée pour ' +
-              'confirmer l\'adresse et la livraison.</p>' +
+              'confirmer ton point relais et la livraison.</p>' +
             '<button type="button" class="send" data-close data-t="ordBack" ' +
               'style="margin-top:22px">Revenir à la boutique</button>' +
           '</div>' +
@@ -386,11 +389,12 @@
     } else if (ship) {
       shipLine = '<div><span>' + t('Livraison', 'Delivery') +
         '<br><small style="color:var(--cream-dim);font-weight:600">' +
-        t('stop desk · ' + w.name, 'desk pickup · ' + w.name) + '</small></span>' +
+        t('point relais · ' + w.name, 'relay point · ' + w.name) + '</small></span>' +
         '<span>' + money(ship) + '</span></div>';
     } else if (w.livraison === 0) {
       shipLine = '<div><span>' + t('Livraison', 'Delivery') +
-        '<br><small style="color:var(--cream-dim);font-weight:600">' + esc(w.name) +
+        '<br><small style="color:var(--cream-dim);font-weight:600">' +
+        t('point relais · ', 'relay point · ') + esc(w.name) +
         '</small></span><span style="color:var(--tea-lt)">' +
         t('Offerte', 'Free') + '</span></div>';
     } else {
@@ -468,7 +472,7 @@
     }
     if (!wil.value) return fail(wil, t('Choisis ta wilaya.', 'Pick your wilaya.'));
     if (adr.value.trim().length < 6) {
-      return fail(adr, t('Donne une adresse où te livrer.', 'Give an address for the delivery.'));
+      return fail(adr, t('Indique le point relais où récupérer ton colis.', 'Tell us the relay point where you will collect.'));
     }
     if (!packs.length) return fail(first, t('Ton panier est vide.', 'Your cart is empty.'));
 

@@ -230,9 +230,14 @@ Si tu en veux une, c'est dans `priceOf()` de `commander.js`.
 
 ### Le formulaire
 
-**Prénom, nom, téléphone, wilaya, adresse**, puis une référence du type
-`MT-EWNRDX`. Les 58 wilayas sont dans `assets/js/wilayas.js` et remplissent
-la liste déroulante toutes seules. La wilaya choisie est mémorisée pour la
+**Prénom, nom, téléphone, wilaya, point relais**, puis une référence du type
+`MT-EWNRDX`. La livraison se fait en **point relais** : le colis part à
+l'agence de la wilaya et le client vient le récupérer, jamais à son adresse.
+Le champ libre sert donc à nommer le point relais (ou un repère pour le
+choisir), et le formulaire le dit noir sur blanc sous les champs.
+
+Les 58 wilayas sont dans `assets/js/wilayas.js` et remplissent la liste
+déroulante toutes seules. La wilaya choisie est mémorisée pour la
 commande suivante.
 
 Le numéro est normalisé avant validation : `+213 555 12 34 56`,
@@ -251,7 +256,7 @@ Deux pages, parce qu'on ne les ouvre pas pour les mêmes raisons.
 
 **`/admin` — les commandes.** C'est l'entrée du back office : c'est ce qu'on
 vient voir tous les jours. Référence, client, téléphone cliquable, wilaya et
-adresse, contenu par doypack, total, le statut à faire avancer
+point relais, contenu par doypack, total, le statut à faire avancer
 (nouvelle → confirmée → livrée), et la suppression.
 
 En haut, quatre compteurs par statut. **Un clic filtre la liste**, un second

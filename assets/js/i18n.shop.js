@@ -21,12 +21,13 @@ window.MATEA_EN_EXTRA = {
   'fPhonePh:placeholder': '0555 12 34 56',
   fWilaya: 'Province (wilaya)',
   fWilayaPick: 'Pick your wilaya',
-  fAddress: 'Delivery address',
-  'fAddressPh:placeholder': 'District, street, number, landmark',
+  fAddress: 'Pickup relay point',
+  'fAddressPh:placeholder': 'Town and name of the relay point, or a landmark',
+  ordRelay: 'Delivery to a <b>relay point</b>: the parcel goes to the agency in your wilaya and you collect it there. It is not delivered to your address.',
   ordSend: 'Confirm the order',
-  ordFine: 'We ask only what we need to call you back. No online payment: you pay on delivery.',
+  ordFine: 'We ask only what we need to call you back. No online payment: you pay when you collect, at the relay point.',
   ordDone: "That's recorded.",
-  ordDoneMsg: 'Keep this reference. We will call you today to confirm the address and the delivery.',
+  ordDoneMsg: 'Keep this reference. We will call you today to confirm your relay point and the delivery.',
   ordBack: 'Back to the shop',
 
   /* admin.html */

@@ -139,6 +139,9 @@
 .recap .tot{border-bottom:0;padding-top:13px;font-size:16px}
 .recap .tot span{font-weight:900}
 
+/* styles.css met tous les <form> en flex pour la landing. Ici les blocs
+   s'empilent : sans ça, champs, note et bouton se partagent une ligne. */
+#orderForm{display:block}
 .fields{display:flex;flex-direction:column;gap:11px}
 .fields label{display:block}
 .fields .lb{display:block;font-size:9.5px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;

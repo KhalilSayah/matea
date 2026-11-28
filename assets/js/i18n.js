@@ -27,14 +27,14 @@
     s3t:'Lift it out', s3b:'A bare birch stick comes back. Nothing left in the cup but tea.',
 
     ctaH:'First batch<br>ships soon.',
-    ctaP:'70 DA a stick, and you fill the pouch yourself: mix whatever flavours you like. No account, no online payment — you pay on delivery.',
+    ctaP:'70 DA a stick, and you fill the pouch yourself: mix whatever flavours you like. No account, no online payment — you pay when you collect, at your relay point.',
     dockT:'Build your own pouch',
     dockS:'70 DA a stick · you pick the flavours',
     ctaBtn:'Send me one',
     okMsg:'On the list. Watch for a small envelope.',
 
     footLead:'A question, or a bulk order?<br>We answer.',
-    footCall:'Call us',
+    footMail:'Email us',
 
     'emailIn:placeholder':'you@email.com',
     'emailIn:aria-label':'Email address',
